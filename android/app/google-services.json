@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "522314379651",
+    "firebase_url": "https://alaa-firebase-project-default-rtdb.firebaseio.com",
+    "project_id": "alaa-firebase-project",
+    "storage_bucket": "alaa-firebase-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:522314379651:android:e72c98352371adda1146b6",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaQcHIW_u3HLHTSnnlSVjpTsWrT51SKMo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:522314379651:android:4af0319e137fa3661146b6",
+        "android_client_info": {
+          "package_name": "com.example.feedscreen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaQcHIW_u3HLHTSnnlSVjpTsWrT51SKMo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
